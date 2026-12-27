@@ -370,8 +370,8 @@ XGBoost developers for the amazing algorithm
 Streamlit team for the web framework
 
 📧 Contact
-Your Name - your.email@example.com
+Your Name - badusiazeez853@gmail.com
 
-Project Link: https://github.com/yourusername/electricity-prediction
+Project Link: https://github.com/badusi/electricity-prediction
 
 Made with ❤️ and Python
