@@ -79,7 +79,7 @@ pip package manager
 
 Step 1: Clone and Setup
 # Clone repository
-git clone https://github.com/yourusername/electricity-prediction.git
+git clone https://github.com/badusi/electricity-prediction.git
 cd electricity-prediction
 
 # Create virtual environment - 1
